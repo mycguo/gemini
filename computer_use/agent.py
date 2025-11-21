@@ -18,7 +18,7 @@ import tempfile
 from google.adk import Agent
 from google.adk.tools.computer_use.computer_use_toolset import ComputerUseToolset
 
-from .playwright import PlaywrightComputer
+from playwright_computer import PlaywrightComputer
 
 # Define user_data_dir path
 profile_name = 'browser_profile_for_adk'
